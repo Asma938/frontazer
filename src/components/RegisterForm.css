@@ -1,0 +1,57 @@
+.register-container {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: #fff;
+  border: 2px solid #6e00ff;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 400px;
+  margin: 100px auto;
+  box-shadow: 0 0 25px rgba(110, 0, 255, 0.4);
+  font-family: 'Orbitron', sans-serif;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form input {
+  background-color: #1e1e1e;
+  border: 1px solid #6e00ff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 15px;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.register-form input:focus {
+  border-color: #ae6fff;
+  outline: none;
+  box-shadow: 0 0 8px #ae6fff;
+}
+
+.register-form button {
+  background: linear-gradient(90deg, #6e00ff, #ae6fff);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.register-form button:hover {
+  box-shadow: 0 0 12px #ae6fff;
+  transform: translateY(-2px);
+}
+
+.register-message {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ff4c4c;
+  text-align: center;
+}
